@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react"
 import apointmentsList from "@/data/Apointments.json"
 import Button from "../buttons/Button"
+import Link from "next/link"
 export interface Appointement {
     date: string
     time: string
@@ -42,8 +43,10 @@ export default function RecentAppointment() {
                     </tr>
                 </tbody>
             </table>
-            <div className="flex">
-                <Button text="more" callback={()=>{}} style="w-full buttonStyle2" />
+            <div className="flex justify-end">
+                <Link href={"/rendez-vous"}>
+                    <Button text="more" callback={()=>{}} style="w-fit buttonStyle2" />
+                </Link>
             </div>
         </div>
     )
