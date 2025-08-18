@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ff875b;
+  --background: #FFE5CF;
   --foreground: #171717;
 }
 
@@ -28,26 +28,64 @@ body {
   @apply text-white bg-black
 }
 .light{
-  @apply text-black bg-[#ff875b]
+  @apply text-black bg-[#FF885B]
 }
 .navbar {
-  @apply bg-amber-50 mx-auto w-fit bottom-0 overflow-hidden flex gap-2 font-bold rounded-b-2xl shadow-xl px-8 text-[#ff875b] text-shadow-amber-950 shadow
+  @apply bg-amber-50 mx-auto w-fit bottom-0 overflow-hidden flex gap-2 font-bold shadow-xl px-8 text-[#ff875b] text-shadow-amber-950 shadow
 }
 .navbar > * {
   @apply hover:bg-[#ff875b] hover:border-amber-50 border-transparent border-2 rounded-2xl hover:text-amber-50 p-4 cursor-pointer
 }
 .landPage {
-  @apply font-sans  p-2 relative h-[80vh]
+  @apply font-sans relative h-fit  flex justify-center items-center 
 }
 .landPage .container {
-  @apply grid grid-cols-2 h-full w-full gap-4
+  @apply bg-amber-50  grid grid-cols-2 h-full w-[80vw] gap-4 py-8 px-4 border-2 rounded-4xl border-amber-50 shadow-amber-50/20 shadow-xl
 }
 .notificationBg {
-  @apply inset-0 fixed bg-black/50 flex justify-center items-center
+  @apply inset-0 fixed bg-black/50 flex justify-center items-center z-100
 }
 .notification {
   @apply p-2 rounded-2xl w-[40vw] flex flex-col items-center bg-[#ff875b] overflow-hidden relative
 }
 .button {
-  @apply z-50 bg-amber-50 text-[#ff875b] m-2 py-2 px-4 rounded-xl font-bold ml-auto cursor-pointer hover:bg-[#ff875b] hover:text-amber-50 transition hover:shadow-2xl hover:shadow-white shadow shadow-[#ff875b] ease-in-out
+  @apply z-50 m-2 py-2 px-4 rounded-xl font-bold cursor-pointer transition hover:shadow-2xl ease-in-out
+}
+.buttonStyle1 {
+  @apply text-[#ff875b] bg-amber-50 hover:bg-[#ff875b] hover:text-amber-50 hover:shadow-white shadow shadow-[#ff875b] hover:border-amber-50 border-1 border-transparent
+}
+.buttonStyle2 {
+  @apply bg-[#ff875b] text-amber-50 hover:text-[#ff875b] border-1 border-transparent hover:border-[#ff875b] hover:bg-amber-50 hover:shadow-white shadow shadow-[#ff875b]
+}
+
+
+.recomndation{
+  @apply flex flex-col items-center justify-center
+}
+.tip {
+  @apply rounded-xl overflow-hidden flex flex-col bg-transparent
+}
+.tip > * {
+  @apply p-1
+}
+.tip h1, .recentAppointment h1{
+  @apply font-bold bg-[#ff875b] text-amber-50 px-4
+}
+.recentAppointment h1{
+  @apply bg-transparent text-[#ff875b]
+}
+.tip div {
+  @apply border rounded-t-none flex gap-2 items-center  py-2 text-[#ff875b] font-bold bg-amber-50 rounded-bl-2xl px-4
+}
+.tipImg {
+  @apply rounded-full p-0 
+}
+.tip span {
+  @apply border-[#ff875b] border-1 border-t-transparent bg-[#ff875b] w-fit text-amber-50 ml-auto px-8 rounded-b-2xl py-0
+}
+.recentAppointment table{
+  @apply bg-amber-50 rounded-2xl overflow-hidden w-full text-center h-[10vh] my-2
+}
+.recentAppointment table thead{
+  @apply border-b-2 border-[#ff875b] rounded-xl 
 }

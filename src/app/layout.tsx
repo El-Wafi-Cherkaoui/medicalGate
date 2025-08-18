@@ -35,7 +35,11 @@ export default function RootLayout({
       <ToggleThemeBtn/>
       <ThemeProvider>
         <NotificationProvider>
-          {children}
+          <div className="landPage">
+            <div className="container">
+              {children}
+            </div>
+          </div>
         </NotificationProvider>
       </ThemeProvider>
       </body>

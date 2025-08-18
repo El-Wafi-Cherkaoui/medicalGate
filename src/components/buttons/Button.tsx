@@ -1,6 +1,6 @@
-export default function Button({text, callback} : {text: string, callback: ()=>void}) {
+export default function Button({text, style, callback} : {text: string,style: string, callback: ()=>void}) {
     return(
-        <button className="button" onClick={callback}>
+        <button className={`button ${style}`} onClick={callback}>
             {text}
         </button>
     )

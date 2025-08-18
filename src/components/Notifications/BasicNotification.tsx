@@ -23,7 +23,7 @@ export default function BasicNotification({title, content, type}: BasicNotificat
                     </div>
                     <div className="text-amber-50 w-full rounded z-50 text-center p-2">
                         <p className="p-1">{content}</p>
-                        <Button text="I am back !" callback={toggleWN}/>
+                        <Button text="I am back !" callback={toggleWN} style="buttonStyle1"/>
                     </div>
                 </div>
             </div>
