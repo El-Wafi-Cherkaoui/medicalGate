@@ -31,10 +31,13 @@ body {
   @apply text-black bg-[#1976D2]
 }
 .navbar {
-  @apply bg-amber-50 mx-auto w-fit bottom-0 overflow-hidden flex gap-2 font-bold shadow-xl px-8 rounded-t-2xl text-shadow-2xs text-[#11468C] shadow-2xl
+  @apply bg-amber-50 mx-auto w-fit bottom-0 mt-5 overflow-hidden flex gap-2 font-bold shadow-xl px-8 rounded-t-2xl text-shadow-2xs text-[#11468C] shadow-2xl
 }
 .navbar > * {
-  @apply hover:bg-[#3D74B6] hover:border-amber-50 border-transparent border-2 rounded-2xl hover:text-amber-50 p-4 cursor-pointer
+  @apply hover:bg-[#3D74B6] hover:border-amber-50 border-transparent border-2 rounded-2xl hover:text-amber-50 p-2 px-4 cursor-pointer my-2
+}
+.navbar > *.active {
+  @apply bg-[#3D74B6] text-amber-50 
 }
 .landPage {
   @apply font-sans relative h-fit  flex justify-center items-center 
@@ -61,11 +64,14 @@ body {
 .tip {
   @apply rounded-xl overflow-hidden flex flex-col bg-transparent
 }
+.tip p {
+  @apply !text-base 
+}
 .tip > * {
   @apply p-1
 }
 .tip div {
-  @apply border rounded-t-none flex gap-2 items-center  py-2 text-[#3D74B6] font-bold bg-amber-50 rounded-bl-2xl px-4
+  @apply h-[10vh] border rounded-t-none flex gap-2 items-center  py-2 text-[#3D74B6] font-bold bg-amber-50 rounded-bl-2xl px-4
 }
 .tipImg {
   @apply rounded-full p-0 
@@ -74,7 +80,10 @@ body {
   @apply border-[#3D74B6] border-1 border-t-transparent bg-[#3D74B6] w-fit text-amber-50 ml-auto px-8 rounded-b-2xl py-0
 }
 .tip h1, .recentAppointment h1{
-  @apply font-bold bg-[#3D74B6] text-amber-50 px-4
+  @apply font-bold bg-[#3D74B6] text-amber-50 px-4 text-2xl 
+}
+.tip h1{
+  @apply text-xl
 }
 .recentAppointment h1{
   @apply bg-transparent text-[#3D74B6]
@@ -87,6 +96,15 @@ body {
 }
 .status{
   @apply p-2 overflow-hidden text-base shadow-2xs flex justify-center items-center gap-2 w-fit mx-auto 
+}
+.appointmentsHeader{
+  @apply flex p-0 h-[8vh] justify-between items-center gap-4 bg-[#3D74B6] rounded-sm mb-4 text-amber-50
+}
+.appointmentsHeader h1{
+  @apply text-amber-50 py-1 px-4 rounded-xl mx-2
+}
+.appointmentsHeader select{
+  @apply bg-amber-50 text-[#3D74B6] py-1 px-4 rounded-xl mx-2
 }
 .appPassed {
   @apply bg-[#3D74B6] text-amber-50 rounded-2xl

@@ -19,7 +19,12 @@ export default function RecentAppointment() {
     }, [])
     return(
         <div className="recentAppointment">
+            <div className="flex justify-between items-center">
             <h1>Recent Appointment: </h1>
+                <Link href={"/rendez-vous"}>
+                    <Button text="more" callback={()=>{}} style="w-fit buttonStyle2" />
+                </Link>
+            </div>
             <table>
                 <thead>
                     <tr>
@@ -46,11 +51,7 @@ export default function RecentAppointment() {
                     </tr>
                 </tbody>
             </table>
-            <div className="flex justify-end">
-                <Link href={"/rendez-vous"}>
-                    <Button text="more" callback={()=>{}} style="w-fit buttonStyle2" />
-                </Link>
-            </div>
+            
         </div>
     )
 }

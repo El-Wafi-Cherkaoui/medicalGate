@@ -1,10 +1,8 @@
 "use client"
-import waterImg from "@p/water.png"
-import Image from "next/image"
 import recomndationsList from "@/data/recomndationsList.json"
 import { useEffect, useState } from "react"
-import Button from "../buttons/Button"
 import RefreshTipBtn from "../buttons/RefreshTipBtn"
+import RecomndationSvgChoice from "./RecomndationSvgChoice"
 
 export interface Recommandation {
     content: string
@@ -26,9 +24,9 @@ export default function Tip() {
         <div className="tip">
             <h1>Today's Health Recomndations : </h1>
             <div className="relative">
+                <RecomndationSvgChoice type={randomTodayTip.type}/>
+                <p className="w-[20ch] text-[#212121bd] !text-sm ">{randomTodayTip.content}</p>
                 <RefreshTipBtn callback={getRandomTip}/>
-                <Image src={waterImg} width={50} height={50} alt="" className="tipImg"/>
-                <p className="w-[15ch] text-[#212121bd]">{randomTodayTip.content}</p>
             </div>
             <span>{randomTodayTip.type}</span>
         </div>
