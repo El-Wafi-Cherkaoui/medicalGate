@@ -8,6 +8,9 @@ export interface Appointement {
     time: string
     doctor: string
     medecin: string
+    speciality: string
+    location: string
+    status: string
 }
 export default function RecentAppointment() {
     const [appointements, setAppointements] = useState<Appointement[]>([])

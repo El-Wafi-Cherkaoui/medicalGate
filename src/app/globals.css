@@ -28,13 +28,13 @@ body {
   @apply text-white bg-black
 }
 .light{
-  @apply text-black bg-[#FF885B]
+  @apply text-black bg-[#1976D2]
 }
 .navbar {
-  @apply bg-amber-50 mx-auto w-fit bottom-0 overflow-hidden flex gap-2 font-bold shadow-xl px-8 text-[#ff875b] text-shadow-amber-950 rounded-t-2xl
+  @apply bg-amber-50 mx-auto w-fit bottom-0 overflow-hidden flex gap-2 font-bold shadow-xl px-8 rounded-t-2xl text-shadow-2xs text-[#11468C] shadow-2xl
 }
 .navbar > * {
-  @apply hover:bg-[#ff875b] hover:border-amber-50 border-transparent border-2 rounded-2xl hover:text-amber-50 p-4 cursor-pointer
+  @apply hover:bg-[#3D74B6] hover:border-amber-50 border-transparent border-2 rounded-2xl hover:text-amber-50 p-4 cursor-pointer
 }
 .landPage {
   @apply font-sans relative h-fit  flex justify-center items-center 
@@ -46,16 +46,16 @@ body {
   @apply inset-0 fixed bg-black/50 flex justify-center items-center z-100
 }
 .notification {
-  @apply p-2 rounded-2xl w-[40vw] flex flex-col items-center bg-[#ff875b] overflow-hidden relative
+  @apply p-2 rounded-2xl w-[40vw] flex flex-col items-center bg-[#3D74B6] overflow-hidden relative
 }
 .button {
   @apply z-50 m-2 py-2 px-4 rounded-xl font-bold cursor-pointer transition hover:shadow-2xl ease-in-out
 }
 .buttonStyle1 {
-  @apply text-[#ff875b] bg-amber-50 hover:bg-[#ff875b] hover:text-amber-50 hover:shadow-white shadow shadow-[#ff875b] hover:border-amber-50 border-1 border-transparent
+  @apply text-[#1F72A6] bg-amber-50 hover:bg-[#1F72A6] hover:text-amber-50 hover:shadow-white shadow shadow-[#1F72A6] hover:border-amber-50 border-1 border-transparent
 }
 .buttonStyle2 {
-  @apply bg-[#ff875b] text-amber-50 hover:text-[#ff875b] border-1 border-transparent hover:border-[#ff875b] hover:bg-amber-50 hover:shadow-white shadow shadow-[#ff875b]
+  @apply bg-[#1F72A6] text-amber-50 hover:text-[#1F72A6] border-1 border-transparent hover:border-[#1F72A6] hover:bg-amber-50 hover:shadow-white shadow shadow-[#3D74B6]
 }
 
 
@@ -69,23 +69,32 @@ body {
   @apply p-1
 }
 .tip h1, .recentAppointment h1{
-  @apply font-bold bg-[#ff875b] text-amber-50 px-4
+  @apply font-bold bg-[#3D74B6] text-amber-50 px-4
 }
 .recentAppointment h1{
-  @apply bg-transparent text-[#ff875b]
+  @apply bg-transparent text-[#3D74B6]
 }
 .tip div {
-  @apply border rounded-t-none flex gap-2 items-center  py-2 text-[#ff875b] font-bold bg-amber-50 rounded-bl-2xl px-4
+  @apply border rounded-t-none flex gap-2 items-center  py-2 text-[#3D74B6] font-bold bg-amber-50 rounded-bl-2xl px-4
 }
 .tipImg {
   @apply rounded-full p-0 
 }
 .tip span {
-  @apply border-[#ff875b] border-1 border-t-transparent bg-[#ff875b] w-fit text-amber-50 ml-auto px-8 rounded-b-2xl py-0
+  @apply border-[#3D74B6] border-1 border-t-transparent bg-[#3D74B6] w-fit text-amber-50 ml-auto px-8 rounded-b-2xl py-0
 }
 .recentAppointment table{
   @apply bg-amber-50 rounded-2xl overflow-hidden w-full text-center h-[10vh] my-2
 }
 .recentAppointment table thead{
-  @apply border-b-2 border-[#ff875b] rounded-xl 
+  @apply border-b-2 border-[#3D74B6] rounded-xl 
+}
+.status{
+  @apply px-2 shadow-2xs
+}
+.appPassed {
+  @apply bg-[#3D74B6] text-amber-50 rounded-2xl
+}
+.appScheduled {
+  @apply bg-[#4CAF50] text-amber-50 rounded-2xl
 }

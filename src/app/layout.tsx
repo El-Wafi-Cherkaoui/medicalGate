@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import ThemeProvider from "@/providers/ThemeProvider";
 import NotificationProvider from "@/providers/NotificationsProvider";
 import ToggleThemeBtn from "@/components/buttons/ToggleThemeBtn";
+import BasicNotification from "@/components/Notifications/BasicNotification";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -32,6 +33,7 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased `}
       >
       <Navbar/>
+      <BasicNotification title="Welcome back James !" content="It been 4 Days since your last visit ..." type="welcomeNotification"/>
       <ToggleThemeBtn/>
       <ThemeProvider>
         <NotificationProvider>

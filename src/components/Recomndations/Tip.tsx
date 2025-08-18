@@ -1,5 +1,5 @@
 "use client"
-import waterImg from "@p/water2.png"
+import waterImg from "@p/water.png"
 import Image from "next/image"
 import recomndationsList from "@/data/recomndationsList.json"
 import { useEffect, useState } from "react"
@@ -28,7 +28,7 @@ export default function Tip() {
             <div className="relative">
                 <RefreshTipBtn callback={getRandomTip}/>
                 <Image src={waterImg} width={50} height={50} alt="" className="tipImg"/>
-                <p className="w-[15ch]">{randomTodayTip.content}</p>
+                <p className="w-[15ch] text-[#212121bd]">{randomTodayTip.content}</p>
             </div>
             <span>{randomTodayTip.type}</span>
         </div>
