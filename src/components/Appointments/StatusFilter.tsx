@@ -3,11 +3,10 @@
 import { useFilter } from "@/store/Filter"
 
 export default function StatusFilter() {
-    const {filteredBy, changeFilter} = useFilter()
+    const {changeFilterAppointment} = useFilter()
     return(
         <div className="filter">
-            {filteredBy}<br/>
-            <select name="filter" id="filterSelect" onChange={(e)=>{changeFilter(e.target.value)}}>
+            <select name="filter" id="filterSelect" onChange={(e)=>{changeFilterAppointment(e.target.value)}}>
                 <option value="All">All</option>
                 <option value="À venir">À venir</option>
                 <option value="Passés">Passés</option>

@@ -1,0 +1,17 @@
+
+{
+    "antecedentsMedicaux": [
+        "Hypertension artérielle",
+        "Diabète de type 2"
+    ],
+    "Allergies" : [
+        "Pénicilline",
+        "Pollens",
+        "Latex"
+    ],
+    "Traitements" : [
+        "Metformine 500mg, 2 fois/jour",
+        "Amlodipine 5mg, 1 fois/jour",
+        "Paracétamol 500mg en cas de douleur"
+    ]
+}

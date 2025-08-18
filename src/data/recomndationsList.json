@@ -1,10 +1,38 @@
 [
-    {
-        "content" : "Buvez 1,5L d’eau",
-        "type" : "X"
-    },
-    {
-        "content" : "Faites 30 minutes de marche",
-        "type" : "Y"
-    }
+  {
+    "content": "Dormez au moins 7 heures",
+    "type": "Sommeil"
+  },
+  {
+    "content": "Évitez les écrans avant de dormir",
+    "type": "Sommeil"
+  },
+  {
+    "content": "Buvez 1,5L d’eau",
+    "type": "Nutrition"
+  },
+  {
+    "content": "Mangez 5 portions de fruits et légumes",
+    "type": "Nutrition"
+  },
+  {
+    "content": "Faites 30 minutes de marche",
+    "type": "Activité physique"
+  },
+  {
+    "content": "Faites des étirements matin et soir",
+    "type": "Activité physique"
+  },
+  {
+    "content": "Privilégiez les protéines au petit-déjeuner",
+    "type": "Nutrition"
+  },
+  {
+    "content": "Évitez les siestes trop longues",
+    "type": "Sommeil"
+  },
+  {
+    "content": "Montez les escaliers au lieu de l’ascenseur",
+    "type": "Activité physique"
+  }
 ]

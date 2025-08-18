@@ -6,12 +6,12 @@ import { useEffect, useState } from "react"
 import Button from "../buttons/Button"
 import RefreshTipBtn from "../buttons/RefreshTipBtn"
 
-export interface Tip {
+export interface Recommandation {
     content: string
     type: string
 }
 export default function Tip() {
-    const [randomTodayTip, setRandomTodayTip] = useState<Tip>({
+    const [randomTodayTip, setRandomTodayTip] = useState<Recommandation>({
         content: "",
         type: ""
     }) 

@@ -8,7 +8,7 @@ import { useFilter } from "@/store/Filter"
 
 export default function AllAppointments() {
     const [orderedAppointements, setOrderedAppointements] = useState<Appointement[]>([])
-    const {filteredBy} = useFilter()
+    const {filterAppointmentBy} = useFilter()
 
     useEffect(()=>{
         setOrderedAppointements( 
@@ -38,7 +38,7 @@ export default function AllAppointments() {
                 <tbody className="space-y-4">
                     {
                         orderedAppointements.map((appointement, key)=>{
-                            if(filteredBy == appointement.status || filteredBy == "All")
+                            if(filterAppointmentBy == appointement.status || filterAppointmentBy == "All")
                             return(
                                 <tr key={key} className=" w-full border-4 border-transparent">
                                     <td>

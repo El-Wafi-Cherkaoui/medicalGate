@@ -58,21 +58,11 @@ body {
   @apply bg-[#1F72A6] text-amber-50 hover:text-[#1F72A6] border-1 border-transparent hover:border-[#1F72A6] hover:bg-amber-50 hover:shadow-white shadow shadow-[#3D74B6]
 }
 
-
-.recomndation{
-  @apply flex flex-col items-center justify-center
-}
 .tip {
   @apply rounded-xl overflow-hidden flex flex-col bg-transparent
 }
 .tip > * {
   @apply p-1
-}
-.tip h1, .recentAppointment h1{
-  @apply font-bold bg-[#3D74B6] text-amber-50 px-4
-}
-.recentAppointment h1{
-  @apply bg-transparent text-[#3D74B6]
 }
 .tip div {
   @apply border rounded-t-none flex gap-2 items-center  py-2 text-[#3D74B6] font-bold bg-amber-50 rounded-bl-2xl px-4
@@ -83,6 +73,12 @@ body {
 .tip span {
   @apply border-[#3D74B6] border-1 border-t-transparent bg-[#3D74B6] w-fit text-amber-50 ml-auto px-8 rounded-b-2xl py-0
 }
+.tip h1, .recentAppointment h1{
+  @apply font-bold bg-[#3D74B6] text-amber-50 px-4
+}
+.recentAppointment h1{
+  @apply bg-transparent text-[#3D74B6]
+}
 .recentAppointment table{
   @apply bg-amber-50 rounded-2xl overflow-hidden w-full text-center h-[10vh] my-2
 }
@@ -90,11 +86,33 @@ body {
   @apply border-b-2 border-[#3D74B6] rounded-xl 
 }
 .status{
-  @apply px-2 shadow-2xs
+  @apply p-2 overflow-hidden text-base shadow-2xs flex justify-center items-center gap-2 w-fit mx-auto 
 }
 .appPassed {
   @apply bg-[#3D74B6] text-amber-50 rounded-2xl
 }
 .appScheduled {
   @apply bg-[#4CAF50] text-amber-50 rounded-2xl
+}
+
+.recomndation{
+  @apply flex flex-col items-center justify-center
+}
+.recommandations h1{
+  @apply text-center text-2xl my-5 rounded font-bold w-full
+}
+.recommandationsHeader{
+  @apply flex p-0 h-[8vh] justify-between items-center gap-4 bg-[#3D74B6] rounded-sm mb-4 text-amber-50
+}
+.recommandationsHeader select{
+  @apply bg-amber-50 text-[#3D74B6] py-1 px-4 rounded-xl mx-2
+}
+.recomndationsTable{
+  @apply w-full
+}
+.recomndationsTable tr{
+  @apply  border-[#3d73b644] border 
+}
+.recomndationsTable tbody tr{
+  @apply  border-[#3d73b644] border hover:bg-[#3D74B6] hover:text-amber-50
 }
