@@ -22,7 +22,7 @@ export default function Tip() {
     },[])
     return(
         <div className="tip">
-            <h1>Today's Health Recomndations : </h1>
+            <h1> Recommandations santé du jour: </h1>
             <div className="relative">
                 <RecomndationSvgChoice type={randomTodayTip.type}/>
                 <p className="w-[20ch] text-[#212121bd] !text-sm ">{randomTodayTip.content}</p>

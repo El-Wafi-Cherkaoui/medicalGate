@@ -34,7 +34,7 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased `}
       >
       <Navbar/>
-      <BasicNotification title="Welcome back James !" content="It been 4 Days since your last visit ..." type="welcomeNotification"/>
+      <BasicNotification title="Content de te revoir, James!" content="Ça fait 4 jours depuis votre dernière visite…" type="welcomeNotification"/>
       <ToggleThemeBtn/>
       <ThemeProvider>
         <NotificationProvider>

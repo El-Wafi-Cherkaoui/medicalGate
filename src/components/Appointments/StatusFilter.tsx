@@ -7,7 +7,7 @@ export default function StatusFilter() {
     return(
         <div className="filter">
             <select name="filter" id="filterSelect" onChange={(e)=>{changeFilterAppointment(e.target.value)}}>
-                <option value="All">All</option>
+                <option value="Tous">Tous</option>
                 <option value="À venir">À venir</option>
                 <option value="Passés">Passés</option>
             </select>

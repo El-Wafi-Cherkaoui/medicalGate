@@ -7,8 +7,8 @@ interface FilterSlice {
 }
 export const useFilter = create<FilterSlice>((set)=> {
     return {
-        filterAppointmentBy: "All",
-        filterRecommandationsBy: "All",
+        filterAppointmentBy: "Tous",
+        filterRecommandationsBy: "Tous",
         changeFilterAppointment: (status) => set((state)=> ({
             filterAppointmentBy: state.filterAppointmentBy = status
         })),

@@ -20,25 +20,24 @@ export default function AllAppointments() {
     return(
         <div className="recentAppointment col-span-2 p-2 text-center fadeIn">
             <div className="appointmentsHeader">
-                <h1>My Appointments: </h1>
+                <h1>Mes rendez-vous:</h1>
                 <StatusFilter/>
             </div>
             <table>
                 <thead>
                     <tr>
                         <th>Date</th>
-                        <th>Time</th>
-                        <th>Doctor</th>
-                        <th>Speciality</th>
+                        <th>Heure</th>
+                        <th>Spécialité</th>
                         <th>Médecin</th>
-                        <th>Location</th>
-                        <th>Status</th>
+                        <th>Lieu</th>
+                        <th>Statut</th>
                     </tr>
                 </thead>
                 <tbody className="space-y-4">
                     {
                         orderedAppointements.map((appointement, key)=>{
-                            if(filterAppointmentBy == appointement.status || filterAppointmentBy == "All")
+                            if(filterAppointmentBy == appointement.status || filterAppointmentBy == "Tous")
                             return(
                                 <tr key={key} className=" w-full border-4 border-transparent">
                                     <td>
@@ -46,9 +45,6 @@ export default function AllAppointments() {
                                     </td>
                                     <td>
                                         {appointement.time}
-                                    </td>
-                                    <td>
-                                        {appointement.doctor}
                                     </td>
                                     <td>
                                         {appointement.speciality}

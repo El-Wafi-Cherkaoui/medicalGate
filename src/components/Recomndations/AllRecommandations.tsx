@@ -11,7 +11,7 @@ export default function AllRecommandations() {
 
     useEffect(()=>{
         setRecommandationsList( 
-            RecommandationList.filter((s)=>s.type == filterRecommandationsBy || filterRecommandationsBy == "All")
+            RecommandationList.filter((s)=>s.type == filterRecommandationsBy || filterRecommandationsBy == "Tous")
         )
     }, [filterRecommandationsBy])
     return(
@@ -24,13 +24,13 @@ export default function AllRecommandations() {
                 <thead>
                     <tr>
                         <th>Catégories</th>
-                        <th>recommandation</th>
+                    <th>Recommandation</th>
                     </tr>
                 </thead>
                 <tbody>
                     {
                         recommandationsList.map((recommandations, key)=>{
-                            if(filterRecommandationsBy == recommandations.type || filterRecommandationsBy == "All")
+                            if(filterRecommandationsBy == recommandations.type || filterRecommandationsBy == "Tous")
                             return(
                                 <tr key={key}>
                                     <td>

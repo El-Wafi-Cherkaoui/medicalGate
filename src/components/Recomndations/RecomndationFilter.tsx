@@ -8,7 +8,7 @@ export default function RecomndationFilter() {
     return(
         <div className="filter">
             <select name="filter" id="filterSelect" onChange={(e)=>{changeFilterRecommandation(e.target.value)}}>
-                <option value="All">All</option>
+                <option value="Tous">Tous</option>
                 {
                     [... new Set(RecommandationList.map((rec)=>rec.type))].map((recType, key)=>{
                         return(
