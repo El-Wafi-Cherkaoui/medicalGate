@@ -15,7 +15,7 @@ export default function AllRecommandations() {
         )
     }, [filterRecommandationsBy])
     return(
-        <div className="recommandations col-span-2 p-2 text-center ">
+        <div className="recommandations col-span-2 p-2 text-center fadeIn">
             <div className="recommandationsHeader">
                 <h1>Les recommandation: </h1>
                 <RecomndationFilter/>

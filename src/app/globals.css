@@ -31,7 +31,7 @@ body {
   @apply text-black bg-[#1976D2]
 }
 .navbar {
-  @apply bg-amber-50 mx-auto w-fit bottom-0 mt-5 overflow-hidden flex gap-2 font-bold shadow-xl px-8 rounded-t-2xl text-shadow-2xs text-[#11468C] shadow-2xl
+  @apply mx-auto w-full md:w-fit text-center bottom-0 mt-5 overflow-hidden flex flex-col md:flex-row gap-2 font-bold shadow-xl px-4 md:px-8 rounded-t-2xl text-shadow-2xs text-[#11468C] shadow-2xl;
 }
 .navbar > * {
   @apply hover:bg-[#3D74B6] hover:border-amber-50 border-transparent border-2 rounded-2xl hover:text-amber-50 p-2 px-4 cursor-pointer my-2
@@ -40,16 +40,16 @@ body {
   @apply bg-[#3D74B6] text-amber-50 
 }
 .landPage {
-  @apply font-sans relative h-fit  flex justify-center items-center 
+  @apply font-sans relative h-fit w-full  justify-center items-center 
 }
 .landPage .container {
-  @apply bg-amber-50  grid grid-cols-2 h-full w-[80vw] gap-4 py-8 px-4 border-2 rounded-4xl border-amber-50 shadow-amber-50/20 shadow-xl
+  @apply bg-amber-50 mx-auto shadow-black/50  shadow-xl   md:grid grid-cols-2 h-full !w-full  gap-4 py-8 px-4 border-2 md:rounded-4xl border-amber-50 
 }
 .notificationBg {
   @apply inset-0 fixed bg-black/50 flex justify-center items-center z-100
 }
 .notification {
-  @apply p-2 rounded-2xl w-[40vw] flex flex-col items-center bg-[#3D74B6] overflow-hidden relative
+  @apply p-2 rounded-2xl sm:w-[40vw] flex flex-col items-center bg-[#3D74B6] overflow-hidden relative
 }
 .button {
   @apply z-50 m-2 py-2 px-4 rounded-xl font-bold cursor-pointer transition hover:shadow-2xl ease-in-out
@@ -62,7 +62,7 @@ body {
 }
 
 .tip {
-  @apply rounded-xl overflow-hidden flex flex-col bg-transparent
+  @apply rounded-xl overflow-hidden flex flex-col bg-transparent hover:scale-120 transition duration-300
 }
 .tip p {
   @apply !text-base 
@@ -89,7 +89,7 @@ body {
   @apply bg-transparent text-[#3D74B6]
 }
 .recentAppointment table{
-  @apply bg-amber-50 rounded-2xl overflow-hidden w-full text-center h-[10vh] my-2
+  @apply  rounded-2xl overflow-hidden w-full text-center h-[10vh] my-2
 }
 .recentAppointment table thead{
   @apply border-b-2 border-[#3D74B6] rounded-xl 
@@ -98,7 +98,7 @@ body {
   @apply p-2 overflow-hidden text-base shadow-2xs flex justify-center items-center gap-2 w-fit mx-auto 
 }
 .appointmentsHeader{
-  @apply flex p-0 h-[8vh] justify-between items-center gap-4 bg-[#3D74B6] rounded-sm mb-4 text-amber-50
+  @apply flex md:p-0 p-2 md:h-[8vh] flex-col overflow-hidden sm:flex-row justify-between items-center md:gap-4 bg-[#3D74B6] rounded-sm mb-4 text-amber-50
 }
 .appointmentsHeader h1{
   @apply text-amber-50 py-1 px-4 rounded-xl mx-2
@@ -120,7 +120,7 @@ body {
   @apply text-center text-2xl my-5 rounded font-bold w-full
 }
 .recommandationsHeader{
-  @apply flex p-0 h-[8vh] justify-between items-center gap-4 bg-[#3D74B6] rounded-sm mb-4 text-amber-50
+  @apply flex md:p-0 p-2 md:h-[8vh] flex-col sm:flex-row justify-between items-center sm:gap-4 bg-[#3D74B6] rounded-sm mb-4 text-amber-50
 }
 .recommandationsHeader select{
   @apply bg-amber-50 text-[#3D74B6] py-1 px-4 rounded-xl mx-2
@@ -133,4 +133,21 @@ body {
 }
 .recomndationsTable tbody tr{
   @apply  border-[#3d73b644] border hover:bg-[#3D74B6] hover:text-amber-50
+}
+
+
+/* animations */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.fadeIn {
+  opacity: 0; 
+  animation: fadeIn 0.5s ease-out .1s forwards;
 }

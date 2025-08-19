@@ -18,7 +18,7 @@ export default function AllAppointments() {
         )
     }, [])
     return(
-        <div className="recentAppointment col-span-2 p-2 text-center">
+        <div className="recentAppointment col-span-2 p-2 text-center fadeIn">
             <div className="appointmentsHeader">
                 <h1>My Appointments: </h1>
                 <StatusFilter/>

@@ -18,7 +18,7 @@ export default function RecentAppointment() {
         setAppointements(apointmentsList)
     }, [])
     return(
-        <div className="recentAppointment">
+        <div className="recentAppointment fadeIn">
             <div className="flex justify-between items-center">
             <h1>Recent Appointment: </h1>
                 <Link href={"/rendez-vous"}>
